@@ -1,0 +1,47 @@
+# --- Environment & credentials (NEVER commit) ---
+.env
+.env.*
+*.env
+credentials.json
+*.pem
+*.key
+.credentials
+
+# --- Backend ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# --- Frontend ---
+node_modules/
+build/
+dist/
+.next/
+.cache/
+yarn-error.log
+npm-debug.log
+.eslintcache
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- Emergent platform ---
+.emergent/
+test_reports/
+
+# --- Local exports ---
+party-pilot-source-*.tar.gz
+party-pilot-source-*.zip

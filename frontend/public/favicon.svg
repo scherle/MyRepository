@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF338F"/>
+      <stop offset="60%" stop-color="#FF107A"/>
+      <stop offset="100%" stop-color="#7928CA"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#050505"/>
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#FF107A" stroke-width="0.6" opacity="0.35"/>
+  <circle cx="32" cy="32" r="23" fill="none" stroke="#FF107A" stroke-width="0.6" opacity="0.45"/>
+  <circle cx="32" cy="32" r="18" fill="none" stroke="#00F0FF" stroke-width="0.6" opacity="0.6"/>
+  <circle cx="32" cy="32" r="13" fill="none" stroke="#FF107A" stroke-width="0.6" opacity="0.7"/>
+  <g filter="url(#glow)">
+    <circle cx="32" cy="32" r="9" fill="url(#core)"/>
+  </g>
+  <circle cx="32" cy="32" r="2.2" fill="#050505"/>
+  <circle cx="32" cy="32" r="0.9" fill="#FF107A"/>
+</svg>

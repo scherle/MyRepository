@@ -1,0 +1,124 @@
+{
+  "theme": "dark",
+  "archetype": "7 (Electric & Neon - Nightclub/Bar Vibe)",
+  "language": "de",
+  "colors": {
+    "background": "#050505",
+    "background_secondary": "#0A0A0E",
+    "surface": "rgba(255, 255, 255, 0.03)",
+    "surface_glass": "rgba(0, 0, 0, 0.6)",
+    "primary": "#FF107A",
+    "primary_hover": "#FF338F",
+    "secondary": "#00F0FF",
+    "secondary_hover": "#33F3FF",
+    "accent": "#7928CA",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "text_muted": "#71717A",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "border_glow_primary": "rgba(255, 16, 122, 0.5)",
+    "border_glow_secondary": "rgba(0, 240, 255, 0.5)",
+    "error": "#FF3B30",
+    "success": "#39FF14"
+  },
+  "typography": {
+    "font_family": {
+      "heading": "'Outfit', sans-serif",
+      "body": "'Manrope', sans-serif",
+      "mono": "'Space Mono', monospace"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter text-white",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-white",
+      "h3": "text-xl sm:text-2xl font-semibold tracking-tight text-white",
+      "body": "text-base font-normal text-text_secondary leading-relaxed",
+      "small": "text-sm font-medium text-text_muted tracking-wide",
+      "overline": "text-xs font-bold uppercase tracking-[0.2em] text-secondary"
+    }
+  },
+  "spacing_and_layout": {
+    "container_padding": "px-6 md:px-12 lg:px-24",
+    "section_spacing": "py-20 md:py-32",
+    "grid_system": {
+      "public_songs": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",
+      "admin_dashboard": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6"
+    },
+    "border_radius": {
+      "card": "rounded-2xl",
+      "button": "rounded-full",
+      "input": "rounded-xl"
+    }
+  },
+  "surfaces_and_micro_themes": {
+    "glassmorphism": {
+      "classes": "bg-black/60 backdrop-blur-2xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.4)]",
+      "usage": ["Sticky Header", "Bottom Audio Player", "Modal Overlays", "Voucher Card"]
+    },
+    "tracing_beam_card": {
+      "classes": "relative overflow-hidden bg-background_secondary rounded-2xl border border-white/5 hover:border-primary/50 transition-colors duration-300",
+      "usage": ["Event Cards", "Song Rating Cards"]
+    },
+    "neon_glow": {
+      "classes": "shadow-[0_0_15px_rgba(255,16,122,0.5)]",
+      "hover_classes": "hover:shadow-[0_0_25px_rgba(255,16,122,0.8)] transition-shadow duration-300",
+      "usage": ["Primary Call to Action Buttons", "Active State Elements"]
+    }
+  },
+  "components_strategy": {
+    "buttons": {
+      "primary": "bg-primary text-white font-bold py-3 px-8 rounded-full shadow-[0_0_15px_rgba(255,16,122,0.4)] hover:shadow-[0_0_25px_rgba(255,16,122,0.7)] hover:bg-primary_hover transition-all duration-300",
+      "secondary": "bg-transparent border border-secondary text-secondary font-bold py-3 px-8 rounded-full hover:bg-secondary/10 hover:shadow-[0_0_15px_rgba(0,240,255,0.3)] transition-all duration-300",
+      "ghost": "bg-transparent text-text_secondary hover:text-white py-2 px-4 rounded-full transition-colors duration-200"
+    },
+    "inputs": {
+      "base": "bg-black/40 border border-white/10 text-white rounded-xl px-4 py-3 focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition-all w-full placeholder:text-text_muted"
+    },
+    "song_card": {
+      "layout": "flex items-center gap-4 p-4 rounded-2xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.05] transition-colors",
+      "cover": "relative w-16 h-16 rounded-xl overflow-hidden group shrink-0",
+      "play_overlay": "absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity backdrop-blur-sm cursor-pointer",
+      "info": "flex-1 min-w-0",
+      "rating": "flex items-center gap-1 shrink-0"
+    },
+    "audio_player": {
+      "layout": "fixed bottom-0 left-0 right-0 z-50 p-4 border-t border-white/10 bg-black/80 backdrop-blur-xl",
+      "inner": "max-w-screen-xl mx-auto flex items-center justify-between gap-4"
+    },
+    "voucher_display": {
+      "card": "mx-auto w-full max-w-sm aspect-[3/4] rounded-3xl border border-primary/30 bg-black/80 backdrop-blur-xl flex flex-col items-center justify-center p-8 relative overflow-hidden shadow-[0_0_50px_rgba(255,16,122,0.2)]",
+      "qr_container": "bg-white p-4 rounded-2xl mb-6 shadow-[0_0_30px_rgba(255,255,255,0.5)]"
+    }
+  },
+  "image_urls": [
+    {
+      "url": "https://images.pexels.com/photos/7258865/pexels-photo-7258865.jpeg",
+      "category": "hero_background",
+      "description": "DJ mixing music at a lively nightclub with vibrant lights. Use as the main background for the public event page with a heavy dark gradient overlay (from-black via-black/80 to-black/40)."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1758200519616-56bac165cb33",
+      "category": "event_cover_1",
+      "description": "DJ performing for a crowd. Use as thumbnail/cover image for active events in the admin dashboard."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1772311698901-fe3fa07141be",
+      "category": "voucher_background",
+      "description": "Colorful cocktails on a dark surface. Use as a subtle, heavily darkened background (bg-black/90) behind the Drink Voucher (Getränkegutschein) modal."
+    }
+  ],
+  "icons": {
+    "library": "lucide-react",
+    "usage": "Use thick, solid strokes (strokeWidth={2.5}) for active states (like rated stars in primary color #FF107A). Use unfilled, low-opacity strokes for inactive states (text_muted)."
+  },
+  "instructions_to_main_agent": [
+    "Install the required fonts: `yarn add @fontsource/outfit @fontsource/manrope @fontsource/space-mono` or add via Google Fonts in index.html.",
+    "Use pure HTML/Tailwind for the public voting UI to allow maximum creative freedom with the glassmorphism and bento grids. Do not rely heavily on Shadcn Card here, build custom `div` structures with the provided glassmorphism classes.",
+    "For the Admin Dashboard, use Shadcn UI components extensively (Table, Dialog, Form, Input, Select) but customize them to match the dark neon theme (override borders to `border-white/10` and backgrounds to `bg-zinc-950`).",
+    "Implement the 30-sec song preview using the native HTML5 `<audio>` element but wrap it in the custom bottom sticky audio player component. Do NOT show native audio controls.",
+    "The 1-5 Star Rating system must update optimistically and use Lucide React `Star` icons. Active stars should glow (`text-primary drop-shadow-[0_0_8px_rgba(255,16,122,0.8)]`).",
+    "For iTunes Search API integration, use `fetch` to `https://itunes.apple.com/search?term=SONGNAME&entity=song&limit=10`. Map the `previewUrl` for the 30s preview and `artworkUrl100` for the cover.",
+    "The 'Getränkegutschein' (drink voucher) logic: After the user rates the required songs, prompt for their email. Upon submission, render the voucher card on screen featuring a QR Code (use `react-qr-code` or similar library).",
+    "Add test IDs (`data-testid`) to all interactive elements: `event-card`, `song-play-button`, `star-rating-1`, `email-input-voucher`, `submit-voucher-btn`, `magic-link-input`.",
+    "In the Admin Analytics view, ensure charts (if any) or ranking lists have high contrast. Rank 1 should be highlighted in Primary color (#FF107A)."
+  ]
+}
